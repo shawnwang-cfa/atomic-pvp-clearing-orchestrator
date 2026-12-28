@@ -5,6 +5,6 @@ bin/
 *.snap.tmp
 coverage.out
 .DS_Store
-orchestrator
-chaos-runner
-demo
+/orchestrator
+/chaos-runner
+/demo
