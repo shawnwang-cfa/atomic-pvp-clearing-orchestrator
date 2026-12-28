@@ -1,0 +1,10 @@
+bin/
+*.wal
+*.wal.tmp
+*.snap
+*.snap.tmp
+coverage.out
+.DS_Store
+orchestrator
+chaos-runner
+demo
